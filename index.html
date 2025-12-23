@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wapp-3</title>
+
+    <!-- custom css  -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- tailwind css cdn  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font awesome cdn  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <!-- Nav bar  -->
+    <nav class="flex justify-between items-center w-[95%] mx-auto mt-[20px] mb-[100px]">
+        <h1 class="font-[700] text-[35px]">snap</h1>
+        <ul class="hidden sm:flex items-center gap-[25px] text-[#b7b7b7]">
+            <li class="items-center">Features<span><i class="fa-solid fa-angle-down"></i></span> </li>
+            <li class="items-center">Company<span><i class="fa-solid fa-angle-down"></i></span></li>
+            <li>Careers</li>
+            <li>About</li>
+        </ul>
+
+        <div class="hidden sm:block">
+            <button class="mr-[30px] text-[#b7b7b7]">Login</button>
+            <button class="text-[#b7b7b7] rounded-[10px] border-[1px] px-[15px] py-[10px]">Register</button>
+        </div>
+        <span class="sm:hidden"><i class="fa-solid fa-bars"></i></span>
+
+    </nav>
+
+    <!-- Hero section  -->
+    <section
+        class="flex flex-col gap-10 md:grid md:grid-cols-1 md:gap-[50px] lg:grid-cols-2 lg:gap-[400px] w-[90%] mx-auto mb-[200px]">
+
+        <!-- content div  -->
+        <div>
+            <h1 class="text-black md:font-[500] text-3xl mb-[20px] lg:font-[700] text-5xl mb-[30px]">Make <br /> remote
+                work</h1>
+            <p class="mb-[30px] text-[#bababa]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consectetur
+                quos fuga cumque officiis vitae. Animi fugit iste autem?</p>
+            <button class="text-white rounded-[10px] border-[1px] px-[15px] py-[10px] bg-black mb-[60px]">Learn
+                more</button>
+            <div class="space-y-[30px] sm:flex gap-[30px]">
+                <img class="h-[30px]" src="images/client-databiz.svg" alt="">
+                <img class="h-[30px]" src="images/client-audiophile.svg" alt="">
+                <img class="h-[30px]" src="images/client-meet.svg" alt="">
+                <img class="h-[30px]" src="images/client-maker.svg" alt="">
+            </div>
+        </div>
+
+        <!-- image div  -->
+        <div>
+            <img class="md:h-[400px] w-[400px] lg:h-[380px]" src="images/image-hero-desktop.png" alt="">
+        </div>
+    </section>
+</body>
+
+</html>
